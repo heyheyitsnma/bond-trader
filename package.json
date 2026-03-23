@@ -1,0 +1,24 @@
+{
+  "name": "workspace",
+  "version": "1.0.0",
+  "description": "",
+  "main": "create-wallet.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@across-protocol/constants": "^3.1.100",
+    "@across-protocol/sdk": "^4.3.133",
+    "@across-protocol/sdk-v2": "^0.24.4",
+    "@gmx-io/sdk": "^1.5.0-alpha-8",
+    "@layerzerolabs/lz-v2-utilities": "^3.0.165",
+    "axios": "^1.13.6",
+    "dotenv": "^17.3.1",
+    "ethers": "^5.7.2",
+    "viem": "^2.47.4"
+  }
+}
